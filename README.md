@@ -23,9 +23,9 @@ This project builds a **machine learning classification model** to predict emplo
    git clone https://github.com/username/CodeClauseInternship_EmployeeAttrition.git
    ```
 2. Install dependencies
-  ```
-  pip install -r requirements.txt
-  ```
+   ```
+     pip install -r requirements.txt
+   ```
 3. Run the Python script / notebook to train and test the model.
 
 
