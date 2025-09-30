@@ -33,7 +33,3 @@ This project builds a **machine learning classification model** to predict emplo
 - HR analytics and predictive modeling.
 - Classification techniques and model evaluation.
 - Feature engineering for real-world HR data.
-
-Classification techniques and model evaluation.
-
-Feature engineering for real-world HR data.
